@@ -22,12 +22,13 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}butto
 @media(max-width:800px){.brand{max-width:58%;border-radius:12px;padding:5px 7px}.brand-symbol{display:none}.brand small{display:none}.controls{gap:3px}.control{padding:5px 8px;min-height:29px;border-width:1px}.card{width:min(440px,88%)}.prompt{bottom:1%;padding:4px 8px}.progress{bottom:1%;padding:4px 8px}}
 @media(max-width:480px){.brand b{font-size:11px}.control{font-size:10px}.prompt{display:none}.progress{font-size:10px}.card{max-height:98%;padding:10px}.illustration{width:clamp(105px,33vw,180px);height:clamp(95px,19vh,160px)}.word{margin-top:5px}.translation{margin-bottom:6px}.card-tools{margin-top:9px}}
 @media(prefers-reduced-motion:reduce){.clues-on .spot::after{animation:none}}
-</style></head>
+</style><style>.wonderland-return{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:.25em;min-width:44px;min-height:34px;padding:3px 9px;border:1px solid #d9ad61;border-radius:999px;background:#fff7e8;color:#4e2d22;font:800 12px/1.1 system-ui,sans-serif;text-decoration:none;white-space:nowrap;flex:none;touch-action:manipulation}.wonderland-return:hover{background:#ffe5b4;color:#402118}.wonderland-return:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px #214335}.wonderland-return-modal{margin-block:4px 8px}@media(pointer:coarse){.wonderland-return{min-height:44px}}</style>
+</head>
 <body><div class="shell"><main class="scene" id="scene">
 <img class="fallback" src="poster.jpg" alt="Santa's Christmas Workshop" />
 <video id="film" src="christmas-workshop.mp4" poster="poster.jpg" autoplay loop muted playsinline preload="auto" aria-label="Animated Christmas workshop"></video>
 <div class="vignette"></div>
-<header class="top"><div class="controls"><button class="control" id="toggle">⏸ Pause</button><button class="control" id="clue" aria-pressed="false">✨ Show Clues</button><button class="control" id="help" aria-label="How to play">❔</button></div></header>
+<header class="top"><div class="controls"><a class="wonderland-return" href="https://yukuri100-commits.github.io/christmas-wonderland/" aria-label="返回 Christmas Wonderland 首頁" title="Back to Christmas Wonderland"><span aria-hidden="true">←</span> <span>返回首頁</span></a><button class="control" id="toggle">⏸ Pause</button><button class="control" id="clue" aria-pressed="false">✨ Show Clues</button><button class="control" id="help" aria-label="How to play">❔</button></div></header>
 <div id="targets" aria-label="Clickable Christmas vocabulary objects"></div>
 <div class="prompt">👆 Touch a character or a Christmas object!</div>
 <div class="progress">⭐ Found <span id="count">0 / 16</span></div>
